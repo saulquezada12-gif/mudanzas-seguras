@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Avanzado para posicionar en Google -->
+  <title>Mudanzas Seguras | Fletes, Empaque y Maniobras en Estado de México y Toda la República</title>
+  <meta name="description" content="Mudanzas Seguras: servicio profesional de mudanzas locales y foráneas en Estado de México y toda la República Mexicana. Empaque con colchoneta, playo, polipapel y cartón. Cotiza por WhatsApp." />
+  <meta name="keywords" content="mudanzas Estado de México, fletes Toluca, mudanzas seguras, mudanzas nacionales México, empaque profesional mudanzas, maniobras pesadas" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mudanzasseguras.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mudanzas Seguras | Estado de México y Toda la República" />
+  <meta property="og:description" content="Tu mudanza segura y confortable con colchoneta, playo y personal capacitado. Cotiza por WhatsApp." />
+  <meta property="og:type" content="website" />
+
+  <!-- Configuración PWA -->
+  <meta name="theme-color" content="#0f294a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Mudanzas Seguras" />
+
+  <!-- Datos Estructurados Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MovingCompany",
+    "name": "Mudanzas Seguras",
+    "areaServed": ["Toluca", "Estado de México", "México"],
+    "description": "Servicio de mudanzas residenciales, corporativas, fletes, maniobras y empaque especializado en Estado de México y toda la República Mexicana.",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand" data-route="inicio">
+        <img src="img/logo-mudanzas.jpg" alt="Logo Mudanzas Seguras" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">MUDANZAS SEGURAS</span>
+          <span class="brand-sub">REPÚBLICA MEXICANA</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <button class="nav-btn active" data-route="inicio">Inicio</button>
+        <button class="nav-btn" data-route="servicios">Servicios</button>
+        <button class="nav-btn" data-route="empaque">Empaque</button>
+        <button class="nav-btn" data-route="cotizar">Cotizar</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="installAppBtn" class="icon-btn" title="Instalar App en celular" style="display: none;">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+        </button>
+
+        <button id="themeToggle" class="icon-btn" aria-label="Cambiar tema">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENEDOR PRINCIPAL DE VENTANAS -->
+  <main id="app-views">
+
+    <!-- ==================== VENTANA 1: INICIO ==================== -->
+    <section id="view-inicio" class="view active">
+      <div class="hero">
+        <div class="container hero-single">
+          <div class="hero-info reveal">
+            <span class="pill-tag"><i class="fa-solid fa-shield-halved"></i> Cobertura en Estado de México y toda la República</span>
+            <h1>Tu mudanza segura y confortable</h1>
+            <p><strong>mudanzas residenciales, fletes, maniobras y empaque profesional</strong></p>
+
+            <div class="hero-cta">
+              <a href="https://wa.me/527295119339"
+                 target="_blank"
+                 rel="noopener"
+                 class="btn-whatsapp btn-hero-xl">
+                <i class="fa-brands fa-whatsapp"></i> Cotizar ahora por WhatsApp
+              </a>
+              <button class="btn-secondary btn-hero-xl" data-route="servicios">
+                Ver Servicios <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <div class="trust-stats">
+              <div class="stat">
+                <strong>100%</strong>
+                <span>Seguros tus muebles</span>
+              </div>
+              <div class="stat">
+                <strong>32 Estados</strong>
+                <span>Cobertura Nacional</span>
+              </div>
+              <div class="stat">
+                <strong>7:00 - 20:00</strong>
+                <span>Atención todos los días</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="features-strip">
+        <div class="container grid-3">
+          <div class="feature-box reveal">
+            <div class="icon-circle"><i class="fa-solid fa-box-open"></i></div>
+            <h3>Empaque Estándar y Embodegaje</h3>
+            <p>En mudanza usamos colchoneta y plástico playo. Para bodega blindamos con polipapel, cartón y playo.</p>
+          </div>
+          <div class="feature-box reveal">
+            <div class="icon-circle"><i class="fa-solid fa-truck-fast"></i></div>
+            <h3>Camionetas en Buen Estado</h3>
+            <p>Unidades cerradas, limpias, con mantenimiento constante y equipadas para proteger tu carga.</p>
+          </div>
+          <div class="feature-box reveal">
+            <div class="icon-circle"><i class="fa-solid fa-people-carry-box"></i></div>
+            <h3>Personal Bien Capacitado</h3>
+            <p>Trabajadores capacitados en carga, acomodo, descenso por escaleras y maniobras cuidadas.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VENTANA 2: SERVICIOS ==================== -->
+    <section id="view-servicios" class="view">
+      <div class="container section-pad">
+        <button class="btn-back" data-route="inicio"><i class="fa-solid fa-arrow-left"></i> Regresar al Inicio</button>
+
+        <div class="section-header">
+          <span class="pill-tag">Soluciones Integrales</span>
+          <h2>Nuestros Servicios de Transporte y Logística</h2>
+          <p>Operamos rutas locales en el Estado de México y viajes exclusivos o compartidos a toda la República Mexicana.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="card-icon"><i class="fa-solid fa-house-chimney"></i></div>
+            <h3>Mudanzas Locales y Foráneas</h3>
+            <p>Traslado puerta a puerta de casas, departamentos y oficinas. Protegemos con colchoneta y plástico playo en Estado de México y toda la República Mexicana.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Carga, acomodo y descarga</li>
+              <li><i class="fa-solid fa-check"></i> Protección con colchoneta y playo</li>
+              <li><i class="fa-solid fa-check"></i> Viajes a Estado de México y toda la República</li>
+            </ul>
+            <button class="btn-outline full-width" onclick="cotizarServicio('Mudanza Local/Foránea')">Cotizar este servicio</button>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+            <h3>Fletes Rápidos y Empresariales</h3>
+            <p>Movemos mercancía, muebles sueltos o pedidos con camionetas en buen estado y atención directa.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Unidades cerradas en buen estado</li>
+              <li><i class="fa-solid fa-check"></i> Rutas en Estado de México</li>
+              <li><i class="fa-solid fa-check"></i> Fletes a toda la República Mexicana</li>
+            </ul>
+            <button class="btn-outline full-width" onclick="cotizarServicio('Flete')">Cotizar este servicio</button>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon"><i class="fa-solid fa-dolly"></i></div>
+            <h3>Maniobras Especializadas</h3>
+            <p>Personal bien capacitado para mover artículos pesados o de difícil acceso con cuidado y orden.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Trabajadores capacitados en maniobras</li>
+              <li><i class="fa-solid fa-check"></i> Cuidado en escaleras y espacios reducidos</li>
+              <li><i class="fa-solid fa-check"></i> Atención en Estado de México y foráneas</li>
+            </ul>
+            <button class="btn-outline full-width" onclick="cotizarServicio('Maniobras')">Cotizar este servicio</button>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon"><i class="fa-solid fa-warehouse"></i></div>
+            <h3>Empaque y Preparación para Bodega</h3>
+            <p>Cuando es para embodegar, protegemos tus pertenencias con polipapel, cartón y playo.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Polipapel para cuidar superficies</li>
+              <li><i class="fa-solid fa-check"></i> Cartón para mayor resguardo</li>
+              <li><i class="fa-solid fa-check"></i> Plástico playo para sellar y fijar</li>
+            </ul>
+            <button class="btn-outline full-width" onclick="cotizarServicio('Empaque para Embodegar')">Cotizar este servicio</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VENTANA 3: EMPAQUE ==================== -->
+    <section id="view-empaque" class="view">
+      <div class="container section-pad">
+        <button class="btn-back" data-route="inicio"><i class="fa-solid fa-arrow-left"></i> Regresar al Inicio</button>
+
+        <div class="section-header">
+          <span class="pill-tag">Protocolo de Seguridad</span>
+          <h2>Empaque</h2>
+          <p>Protegemos tus muebles con colchoneta y plástico playo en mudanza, y con polipapel, cartón y playo cuando es para embodegar.</p>
+        </div>
+
+        <div class="comparison-grid">
+          <div class="protocol-card">
+            <div class="badge-blue">MUDANZA Y TRASLADO</div>
+            <h3>Colchoneta + Plástico Playo</h3>
+            <p>Ideal para traslados en Estado de México y a toda la República Mexicana.</p>
+            <ol class="step-list">
+              <li><strong>Protección con colchoneta:</strong> Cubrimos muebles para amortiguar golpes y roces durante el traslado.</li>
+              <li><strong>Sujeción con playo:</strong> Envolvemos con plástico playo para mantener todo firme y limpio.</li>
+              <li><strong>Acomodo seguro:</strong> Personal capacitado acomoda cada pieza en camionetas en buen estado.</li>
+            </ol>
+          </div>
+
+          <div class="protocol-card highlight-border">
+            <div class="badge-navy">PARA EMBODEGAR</div>
+            <h3>Polipapel + Cartón + Playo</h3>
+            <p>Diseñado cuando tus pertenencias van a quedar guardadas en bodega.</p>
+            <ol class="step-list">
+              <li><strong>Polipapel:</strong> Primera capa protectora para cuidar acabados y superficies delicadas.</li>
+              <li><strong>Cartón:</strong> Refuerzo exterior para proteger bordes y zonas sensibles.</li>
+              <li><strong>Plástico playo:</strong> Sellado firme para mantener el empaque compacto y protegido.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VENTANA 4: COTIZADOR COMPLETO ==================== -->
+    <section id="view-cotizar" class="view">
+      <div class="container section-pad">
+        <button class="btn-back" data-route="inicio"><i class="fa-solid fa-arrow-left"></i> Regresar al Inicio</button>
+
+        <div class="quote-wrapper">
+          <div class="quote-info">
+            <span class="pill-tag">Respuesta Inmediata</span>
+            <h2>Cotiza tu Mudanza o Flete</h2>
+            <p>Completa los datos de tu servicio. Al enviar, se abrirá <strong>WhatsApp</strong> directamente al <strong>7295119339</strong>.</p>
+
+            <div class="contact-card">
+              <p><i class="fa-solid fa-location-dot"></i> <strong>Base Operativa:</strong> Toluca, Estado de México.</p>
+              <p><i class="fa-solid fa-map"></i> <strong>Cobertura:</strong> Estado de México y toda la República Mexicana.</p>
+              <p><i class="fa-solid fa-clock"></i> <strong>Horario:</strong> Lunes a domingo, de 7:00 a.m. a 8:00 p.m.</p>
+            </div>
+          </div>
+
+          <form id="fullQuoteForm" class="quote-form-card">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Tu Nombre *</label>
+                <input type="text" id="fNombre" placeholder="Ej. Carlos Mendoza" required />
+              </div>
+              <div class="form-group">
+                <label>Fecha tentativa *</label>
+                <input type="date" id="fFecha" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Origen *</label>
+                <input type="text" id="fOrigen" placeholder="Ej. Toluca, Estado de México" required />
+              </div>
+              <div class="form-group">
+                <label>Destino *</label>
+                <input type="text" id="fDestino" placeholder="Ej. Monterrey o Estado de México" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Tipo de Servicio *</label>
+                <select id="fTipo">
+                  <option value="Mudanza Residencial">Mudanza Residencial</option>
+                  <option value="Mudanza Corporativa / Oficina">Mudanza Corporativa / Oficina</option>
+                  <option value="Flete Directo">Flete Directo</option>
+                  <option value="Maniobras">Maniobras</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Tipo de Empaque Requerido</label>
+                <select id="fEmpaque">
+                  <option value="Mudanza (Colchoneta y Plástico Playo)">Mudanza (Colchoneta y Plástico Playo)</option>
+                  <option value="Para Embodegar (Polipapel, Cartón y Playo)">Para Embodegar (Polipapel, Cartón y Playo)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Lista breve de muebles o detalles (pisos, escaleras, maniobras)</label>
+              <textarea id="fDetalles" rows="3" placeholder="Ej. Sala, refrigerador, comedor, cama matrimonial. Segundo piso."></textarea>
+            </div>
+
+            <button type="submit" class="btn-whatsapp full-width btn-lg">
+              <i class="fa-brands fa-whatsapp"></i> Enviar Cotización a WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/527295119339"
+     target="_blank"
+     rel="noopener"
+     class="whatsapp-float"
+     aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Cotizar ahora</span>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>MUDANZAS SEGURAS</h4>
+        <p>Mudanzas, fletes, maniobras y empaque en Estado de México y toda la República Mexicana.</p>
+      </div>
+      <div class="footer-links">
+        <button data-route="inicio">Inicio</button>
+        <button data-route="servicios">Servicios</button>
+        <button data-route="empaque">Empaque</button>
+        <button data-route="cotizar">Cotizar</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
